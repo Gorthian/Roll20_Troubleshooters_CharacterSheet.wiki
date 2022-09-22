@@ -6,6 +6,7 @@ Nachdem wir nun die notwendigen Änderungen am Bogen durchgeführt haben um Mehr
 * [Tutorial von Hitdice](https://youtu.be/DTp_pA7Gnos)
 
 **ACHTUNG**
+
 Auf Grund der dahinter stehenden Technik werden neue Texte immer erst zeitverzögert in Deutsch auf R20 erscheinen.
 Erst wenn der neue englische Text online ist, kann ich die deutsche Übersetzung über Crowdin einpflegen.
 Bis diese dann wieder im Bogen erscheint können ein paar Tage vergehen.
