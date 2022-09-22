@@ -7,3 +7,7 @@ Im Rahmen des deutschen Crowdfundings von **The Troubleshooters** wurde auch die
 * [TS @ Helmgast](https://helmgast.se/en/the-troubleshooters/)
 * [TS @ Green Gorilla](https://greengorilla.de/the-troubleshooters/)
 * [Das Crowdfunding](https://www.gameontabletop.com/cf705/the-troubleshooters-rollenspiel.html)
+
+## Weitere Themen
+
+* [[Mehrsprachigkeit]]
