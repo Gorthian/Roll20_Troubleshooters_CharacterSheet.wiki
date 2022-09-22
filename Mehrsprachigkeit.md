@@ -18,4 +18,6 @@ Roll20 versucht automatisch die Sprache zu verwenden die als Standard in Deinem 
 
 ## Da stimmt aber was mit der Übersetzung nicht
 
-Fehler in der Übersetzung kannst Du gerne selbst über Crowdin anpassen (Links siehe oben) oder mir [hier](https://github.com/Gorthian/Roll20_Troubleshooters_CharacterSheet/milestone/1) melden
+Fehler in der Übersetzung kannst Du gerne selbst über Crowdin anpassen (Links siehe oben) oder mir [hier](https://github.com/Gorthian/Roll20_Troubleshooters_CharacterSheet/milestone/1) melden.
+
+Dabei kann ich aber bestenfalls Übersetzungen beeinflussen, die sich auf dem Charakterbogen im Reiter _Character Sheet_ befinden. Alle anderen Elemente gehören zum Kernsystem von Roll20 und müssten dann direkt von denen übersetzt werden.
