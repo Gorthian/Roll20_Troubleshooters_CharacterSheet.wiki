@@ -15,3 +15,7 @@ Bis diese dann wieder im Bogen erscheint können ein paar Tage vergehen.
 ## Wie stelle ich die Sprache ein?
 
 Roll20 versucht automatisch die Sprache zu verwenden die als Standard in Deinem Profil hinterlegt ist.
+
+## Da stimmt aber was mit der Übersetzung nicht
+
+Fehler in der Übersetzung kannst Du gerne selbst über Crowdin anpassen (Links siehe oben) oder mir [hier](https://github.com/Gorthian/Roll20_Troubleshooters_CharacterSheet/milestone/1) melden
