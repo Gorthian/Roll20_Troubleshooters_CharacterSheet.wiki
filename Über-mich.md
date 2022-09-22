@@ -2,7 +2,8 @@
 
 * Ich bin **kein** fester Mitarbeiter von Green Gorilla oder Helmgast.
 
-** Bei Fragen und Problemen die direkt einen der beiden Verlage betreffen (Copyright, weitere Veröffentlichungen, usw.) nutzt bitte deren Kontakmöglichkeiten.
+Bei Fragen und Problemen die direkt einen der beiden Verlage betreffen (Copyright, weitere Veröffentlichungen, usw.) nutzt bitte deren Kontakmöglichkeiten.
+
 * Ich bin **kein** professioneller Webentwickler.
 
 # Warum mache ich dann diesen Charakterbogen?
